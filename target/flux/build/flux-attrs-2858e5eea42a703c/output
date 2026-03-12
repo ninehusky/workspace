@@ -1,2 +1,0 @@
-cargo:rerun-if-env-changed=FLUX_BUILD_SYSROOT
-cargo:rustc-cfg=flux_sysroot
