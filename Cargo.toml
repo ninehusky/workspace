@@ -1,0 +1,14 @@
+[workspace]
+members = ["iface", "driver"]
+resolver = "2"
+
+[package]
+name = "repro"
+
+[package.metadata.flux]
+enabled = true
+check_overflow = "lazy"
+
+[dependencies]
+flux-rs = { git  = "https://github.com/flux-rs/flux.git" }
+flux-core = { git = "https://github.com/flux-rs/flux.git" }

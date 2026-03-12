@@ -1,0 +1,123 @@
+60 roots for crate flux_rs:
+  <bitvec::BV32 as core::fmt::Debug>::fmt
+  <bitvec::BV32 as core::clone::Clone>::clone
+  <bitvec::BV32 as core::hash::Hash>::hash
+  <bitvec::BV32 as core::cmp::PartialOrd>::partial_cmp
+  <bitvec::BV32 as core::cmp::PartialOrd>::le
+  <bitvec::BV32 as core::cmp::PartialOrd>::lt
+  <bitvec::BV32 as core::cmp::PartialOrd>::ge
+  <bitvec::BV32 as core::cmp::PartialOrd>::gt
+  bitvec::BV32::new
+  bitvec::BV32::wrapping_add
+  <bitvec::BV32 as core::convert::From<u32>>::from
+  <bitvec::BV32 as core::convert::Into<u32>>::into
+  <bitvec::BV32 as core::ops::Not>::not
+  <bitvec::BV32 as core::ops::BitAnd>::bitand
+  <bitvec::BV32 as core::ops::BitAnd<u32>>::bitand
+  <bitvec::BV32 as core::ops::BitOr>::bitor
+  <bitvec::BV32 as core::ops::BitOr<u32>>::bitor
+  <bitvec::BV32 as core::ops::Shl>::shl
+  <bitvec::BV32 as core::ops::Shl<u8>>::shl
+  <bitvec::BV32 as core::ops::Shl<u32>>::shl
+  <bitvec::BV32 as core::ops::Shr>::shr
+  <bitvec::BV32 as core::ops::Shr<u32>>::shr
+  <bitvec::BV32 as core::ops::Shr<u8>>::shr
+  <bitvec::BV32 as core::ops::Add>::add
+  <bitvec::BV32 as core::ops::Sub>::sub
+  <bitvec::BV32 as core::ops::Rem>::rem
+  <bitvec::BV32 as core::cmp::PartialEq>::eq
+  <bitvec::BV32 as core::cmp::PartialEq>::ne
+  <bitvec::BV32 as core::cmp::PartialEq<u32>>::eq
+  <bitvec::BV32 as core::cmp::PartialEq<u32>>::ne
+  <bitvec::BV8 as core::fmt::Debug>::fmt
+  <bitvec::BV8 as core::clone::Clone>::clone
+  <bitvec::BV8 as core::hash::Hash>::hash
+  <bitvec::BV8 as core::cmp::PartialOrd>::partial_cmp
+  <bitvec::BV8 as core::cmp::PartialOrd>::le
+  <bitvec::BV8 as core::cmp::PartialOrd>::lt
+  <bitvec::BV8 as core::cmp::PartialOrd>::ge
+  <bitvec::BV8 as core::cmp::PartialOrd>::gt
+  bitvec::BV8::new
+  bitvec::BV8::wrapping_add
+  <bitvec::BV8 as core::convert::From<u8>>::from
+  <bitvec::BV8 as core::convert::Into<u8>>::into
+  <bitvec::BV8 as core::ops::Not>::not
+  <bitvec::BV8 as core::ops::BitAnd>::bitand
+  <bitvec::BV8 as core::ops::BitAnd<u8>>::bitand
+  <bitvec::BV8 as core::ops::BitOr>::bitor
+  <bitvec::BV8 as core::ops::BitOr<u8>>::bitor
+  <bitvec::BV8 as core::ops::Shl>::shl
+  <bitvec::BV8 as core::ops::Shl<u8>>::shl
+  <bitvec::BV8 as core::ops::Shr>::shr
+  <bitvec::BV8 as core::ops::Shr<u8>>::shr
+  <bitvec::BV8 as core::ops::Add>::add
+  <bitvec::BV8 as core::ops::Sub>::sub
+  <bitvec::BV8 as core::ops::Rem>::rem
+  <bitvec::BV8 as core::cmp::PartialEq>::eq
+  <bitvec::BV8 as core::cmp::PartialEq>::ne
+  <bitvec::BV8 as core::cmp::PartialEq<u8>>::eq
+  <bitvec::BV8 as core::cmp::PartialEq<u8>>::ne
+  assert
+  unreachable
+60 roots for crate flux_rs:
+  <bitvec::BV32 as core::fmt::Debug>::fmt
+  <bitvec::BV32 as core::clone::Clone>::clone
+  <bitvec::BV32 as core::hash::Hash>::hash
+  <bitvec::BV32 as core::cmp::PartialOrd>::partial_cmp
+  <bitvec::BV32 as core::cmp::PartialOrd>::le
+  <bitvec::BV32 as core::cmp::PartialOrd>::lt
+  <bitvec::BV32 as core::cmp::PartialOrd>::ge
+  <bitvec::BV32 as core::cmp::PartialOrd>::gt
+  bitvec::BV32::new
+  bitvec::BV32::wrapping_add
+  <bitvec::BV32 as core::convert::From<u32>>::from
+  <bitvec::BV32 as core::convert::Into<u32>>::into
+  <bitvec::BV32 as core::ops::Not>::not
+  <bitvec::BV32 as core::ops::BitAnd>::bitand
+  <bitvec::BV32 as core::ops::BitAnd<u32>>::bitand
+  <bitvec::BV32 as core::ops::BitOr>::bitor
+  <bitvec::BV32 as core::ops::BitOr<u32>>::bitor
+  <bitvec::BV32 as core::ops::Shl>::shl
+  <bitvec::BV32 as core::ops::Shl<u8>>::shl
+  <bitvec::BV32 as core::ops::Shl<u32>>::shl
+  <bitvec::BV32 as core::ops::Shr>::shr
+  <bitvec::BV32 as core::ops::Shr<u32>>::shr
+  <bitvec::BV32 as core::ops::Shr<u8>>::shr
+  <bitvec::BV32 as core::ops::Add>::add
+  <bitvec::BV32 as core::ops::Sub>::sub
+  <bitvec::BV32 as core::ops::Rem>::rem
+  <bitvec::BV32 as core::cmp::PartialEq>::eq
+  <bitvec::BV32 as core::cmp::PartialEq>::ne
+  <bitvec::BV32 as core::cmp::PartialEq<u32>>::eq
+  <bitvec::BV32 as core::cmp::PartialEq<u32>>::ne
+  <bitvec::BV8 as core::fmt::Debug>::fmt
+  <bitvec::BV8 as core::clone::Clone>::clone
+  <bitvec::BV8 as core::hash::Hash>::hash
+  <bitvec::BV8 as core::cmp::PartialOrd>::partial_cmp
+  <bitvec::BV8 as core::cmp::PartialOrd>::le
+  <bitvec::BV8 as core::cmp::PartialOrd>::lt
+  <bitvec::BV8 as core::cmp::PartialOrd>::ge
+  <bitvec::BV8 as core::cmp::PartialOrd>::gt
+  bitvec::BV8::new
+  bitvec::BV8::wrapping_add
+  <bitvec::BV8 as core::convert::From<u8>>::from
+  <bitvec::BV8 as core::convert::Into<u8>>::into
+  <bitvec::BV8 as core::ops::Not>::not
+  <bitvec::BV8 as core::ops::BitAnd>::bitand
+  <bitvec::BV8 as core::ops::BitAnd<u8>>::bitand
+  <bitvec::BV8 as core::ops::BitOr>::bitor
+  <bitvec::BV8 as core::ops::BitOr<u8>>::bitor
+  <bitvec::BV8 as core::ops::Shl>::shl
+  <bitvec::BV8 as core::ops::Shl<u8>>::shl
+  <bitvec::BV8 as core::ops::Shr>::shr
+  <bitvec::BV8 as core::ops::Shr<u8>>::shr
+  <bitvec::BV8 as core::ops::Add>::add
+  <bitvec::BV8 as core::ops::Sub>::sub
+  <bitvec::BV8 as core::ops::Rem>::rem
+  <bitvec::BV8 as core::cmp::PartialEq>::eq
+  <bitvec::BV8 as core::cmp::PartialEq>::ne
+  <bitvec::BV8 as core::cmp::PartialEq<u8>>::eq
+  <bitvec::BV8 as core::cmp::PartialEq<u8>>::ne
+  assert
+  unreachable
+[1msummary.[0m 60 functions processed: 2 checked; 58 trusted; 0 ignored. 0 constraints solved. Finished in 35.81ms[0m

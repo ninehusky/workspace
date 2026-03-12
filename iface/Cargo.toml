@@ -1,0 +1,10 @@
+[package]
+name = "iface"
+version = "0.1.0"
+edition = "2021"
+
+# Commenting out the lines below cause Flux to ICE
+# when querying the no-panicness of the functions in `iface`.
+[package.metadata.flux]
+enabled = true
+check_overflow = "lazy"

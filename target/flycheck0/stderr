@@ -1,0 +1,53 @@
+warning: /Users/acheung/Desktop/workspace/Cargo.toml: no edition set: defaulting to the 2015 edition while the latest is 2024
+   0.015730834s  INFO prepare_target{force=false package_id=driver v0.1.0 (/Users/acheung/Desktop/workspace/driver) target="driver"}: cargo::core::compiler::fingerprint: fingerprint error for driver v0.1.0 (/Users/acheung/Desktop/workspace/driver)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("driver", ["lib"], "/Users/acheung/Desktop/workspace/driver/src/lib.rs", Edition2024) }
+   0.015747667s  INFO prepare_target{force=false package_id=driver v0.1.0 (/Users/acheung/Desktop/workspace/driver) target="driver"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/acheung/Desktop/workspace/target/debug/.fingerprint/driver-4ebda0df88bdcd05/lib-driver`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::backtrace::Backtrace>::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.018594042s  INFO prepare_target{force=false package_id=driver v0.1.0 (/Users/acheung/Desktop/workspace/driver) target="driver"}: cargo::core::compiler::fingerprint: fingerprint error for driver v0.1.0 (/Users/acheung/Desktop/workspace/driver)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("driver", ["lib"], "/Users/acheung/Desktop/workspace/driver/src/lib.rs", Edition2024) }
+   0.018599917s  INFO prepare_target{force=false package_id=driver v0.1.0 (/Users/acheung/Desktop/workspace/driver) target="driver"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/acheung/Desktop/workspace/target/debug/.fingerprint/driver-e691dea9f7fa884e/test-lib-driver`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::backtrace::Backtrace>::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+    Checking driver v0.1.0 (/Users/acheung/Desktop/workspace/driver)
+error: could not compile `driver` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `driver` (lib test) due to 1 previous error

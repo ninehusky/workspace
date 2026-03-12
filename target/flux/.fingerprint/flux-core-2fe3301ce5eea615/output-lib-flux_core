@@ -1,0 +1,55 @@
+53 roots for crate flux_core:
+  iter::adapters::enumerate::_::__FluxExternImplStructIteratorEnumerate::<I>::__flux_extern_extract_impl_id
+  iter::adapters::enumerate::_::__FluxExternImplStructIteratorEnumerate::<I>::next
+  iter::adapters::map::_::__FluxExternImplStructIteratorMap::<B, I, F>::__flux_extern_extract_impl_id
+  iter::adapters::map::_::__FluxExternImplStructIteratorMap::<B, I, F>::next
+  iter::adapters::skip::_::__FluxExternImplStructIteratorSkip::<I>::__flux_extern_extract_impl_id
+  iter::adapters::skip::_::__FluxExternImplStructIteratorSkip::<I>::next
+  iter::range::_::__FluxExternImplStructStepusize::__flux_extern_extract_impl_id
+  iter::range::_::__FluxExternImplStructStepi32::__flux_extern_extract_impl_id
+  iter::range::_::__FluxExternImplStructIteratorRange::<A>::__flux_extern_extract_impl_id
+  iter::range::_::__FluxExternImplStructIteratorRange::<A>::next
+  iter::traits::collect::_::__FluxExternTraitIntoIterator::into_iter
+  iter::traits::collect::_::__FluxExternImplStructIntoIteratorI::<I>::__flux_extern_extract_impl_id
+  iter::traits::collect::_::__FluxExternImplStructIntoIteratorI::<I>::into_iter
+  iter::traits::iterator::_::__FluxExternTraitIterator::next
+  iter::traits::iterator::_::__FluxExternTraitIterator::enumerate
+  iter::traits::iterator::_::__FluxExternTraitIterator::map
+  iter::traits::iterator::_::__FluxExternTraitIterator::skip
+  iter::traits::iterator::_::__FluxExternTraitIterator::for_each
+  iter::traits::iterator::_::__FluxExternTraitIterator::collect
+  ops::index::_::__FluxExternTraitIndex::index
+  mem::_::__flux_extern_spec_size_of
+  option::_::__FluxExternImplStructOption::<T>::is_some
+  option::_::__FluxExternImplStructOption::<T>::is_none
+  option::_::__FluxExternImplStructOption::<T>::unwrap
+  option::_::__FluxExternImplStructOption::<T>::as_ref
+  option::_::__FluxExternImplStructOption::<T>::as_mut
+  option::_::__FluxExternImplStructOption::<T>::as_slice
+  option::_::__FluxExternImplStructOption::<T>::as_mut_slice
+  cmp::_::__FluxExternTraitPartialEq::eq
+  cmp::_::__FluxExternTraitPartialEq::ne
+  clone::_::__FluxExternTraitClone::clone
+  slice::index::_::__FluxExternImplStructIndexSliceT::<T, I>::__flux_extern_extract_impl_id
+  slice::index::_::__FluxExternImplStructIndexSliceT::<T, I>::index
+  slice::index::_::__FluxExternImplStructSliceIndexusize::<T>::__flux_extern_extract_impl_id
+  slice::index::_::__FluxExternImplStructSliceIndexRange::<T>::__flux_extern_extract_impl_id
+  slice::iter::_::__FluxExternImplStructIter::<'a, T>::as_slice
+  slice::iter::_::__FluxExternImplStructIteratorIter::<'a, T>::__flux_extern_extract_impl_id
+  slice::iter::_::__FluxExternImplStructIteratorIter::<'a, T>::next
+  slice::iter::_::__FluxExternImplStructIntoIteratorRefSliceT::<'a, T>::__flux_extern_extract_impl_id
+  slice::iter::_::__FluxExternImplStructIntoIteratorRefSliceT::<'a, T>::into_iter
+  slice::_::__FluxExternImplStructSliceT::<T>::len
+  slice::_::__FluxExternImplStructSliceT::<T>::is_empty
+  slice::_::__FluxExternImplStructSliceT::<T>::first
+  slice::_::__FluxExternImplStructSliceT::<T>::iter
+  slice::_::__FluxExternImplStructSliceT::<T>::split_at
+  slice::_::__FluxExternImplStructSliceT::<T>::as_ptr
+  slice::_::__FluxExternImplStructSliceT::<T>::as_mut_ptr
+  num::_::__FluxExternImplStructusize::saturating_sub
+  ptr::const_ptr::_::__FluxExternImplStructConstPtrT::<T>::add
+  ptr::mut_ptr::_::__FluxExternImplStructMutPtrT::<T>::add
+  ptr::_::__flux_extern_spec_read
+  ptr::_::__flux_extern_spec_write
+  convert::_::__FluxExternTraitTryInto::try_into
+[1msummary.[0m 0 functions processed: 0 checked; 0 trusted; 0 ignored. 0 constraints solved. Finished in 34.33ms[0m
